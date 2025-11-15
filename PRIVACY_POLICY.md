@@ -33,4 +33,4 @@ If we make significant changes, we will update the “Last Updated” date above
 
 6. Contact
 If you have questions about this privacy policy or the extension, please contact:
-📧 mail.alanturing@gmail.com (replace with your email)
+📧 mail.alanturing@gmail.com
